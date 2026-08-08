@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    
+    <div class="mother-div">
+        <div class="announcement-div">
+            <h2>Announcement</h2>
+            <p id="announcements">No announcements at the moment.</p>
+        </div>
+
+        <div class="login-form">
+            <form class="login-form-" method="POST">
+                <h2>Login</h2>
+                
+                <label for="username">Student ID:</label>
+                <input type="text" id="username" name="username" placeholder="Enter ID Number" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter Password" required>
+              
+                <div class="options">
+                    <label class="remember">
+                        <input type="checkbox" name="remember" id=""> Remember Me
+                    </label>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+    </div>
+
+
+    <div id="footer"></div>
+
+    <script src="js/headLoader.js"></script>
+    <script src="js/footerLoader.js"></script>
+</body>
+</html>
