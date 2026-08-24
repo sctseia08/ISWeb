@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
 
                 setTimeout(() => {
-                    window.location.href = "student1.html";
+                    window.location.href = "html/student1.html";
                 }, 1000);
             } else {
                 if (messageBox) {
